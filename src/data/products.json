@@ -1,0 +1,146 @@
+[
+  {
+    "id": "resume-ai-pro",
+    "name": "ResumeAI Pro",
+    "description": "Build ATS-friendly resumes with guided sections, keyword scoring, and AI help for summaries and bullet points—export to PDF in one click.",
+    "price": 12,
+    "currency": "USD",
+    "period": "monthly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "120+ role-based templates",
+      "ATS keyword suggestions",
+      "Version history",
+      "PDF & DOCX export"
+    ],
+    "icon": "📄",
+    "iconSrc": "/assets/icons/resume-ai-pro.svg"
+  },
+  {
+    "id": "designflow-studio",
+    "name": "DesignFlow Studio",
+    "description": "Ship interfaces faster with vector editing, shared libraries, and live multiplayer—hand off specs and assets without leaving the canvas.",
+    "price": 29,
+    "currency": "USD",
+    "period": "monthly",
+    "tag": "Best Seller",
+    "tagType": "best seller",
+    "features": [
+      "Unlimited files & boards",
+      "Real-time collaboration",
+      "Design tokens & libraries",
+      "Developer-ready export"
+    ],
+    "icon": "🎨",
+    "iconSrc": "/assets/icons/designflow-studio.svg"
+  },
+  {
+    "id": "codeassist-ai",
+    "name": "CodeAssist AI",
+    "description": "Pair-program with an assistant that understands your repo—get completions, refactors, tests, and security-aware suggestions across stacks.",
+    "price": 19,
+    "currency": "USD",
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "Multi-language support",
+      "Inline refactor & explain",
+      "Test scaffolding",
+      "Secret-scan aware prompts"
+    ],
+    "icon": "💻",
+    "iconSrc": "/assets/icons/codeassist-ai.svg"
+  },
+  {
+    "id": "dataviz-pro",
+    "name": "DataViz Pro",
+    "description": "Connect spreadsheets or APIs and publish interactive dashboards your team can trust—with scheduled refreshes and viewer permissions.",
+    "price": 149,
+    "currency": "USD",
+    "period": "yearly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "35+ visualization types",
+      "Scheduled data refresh",
+      "Embed & share links",
+      "CSV, SQL & REST connectors"
+    ],
+    "icon": "📊",
+    "iconSrc": "/assets/icons/dataviz-pro.svg"
+  },
+  {
+    "id": "videomaker-suite",
+    "name": "VideoMaker Suite",
+    "description": "Produce launch clips and ads with timeline editing, AI narration, subtitles, and brand-safe templates sized for every channel.",
+    "price": 39,
+    "currency": "USD",
+    "period": "monthly",
+    "tag": "Best Seller",
+    "tagType": "best seller",
+    "features": [
+      "Royalty-free music & SFX",
+      "Auto captions & translate",
+      "Brand kit & presets",
+      "Export up to 4K"
+    ],
+    "icon": "🎬",
+    "iconSrc": "/assets/icons/videomaker-suite.svg"
+  },
+  {
+    "id": "seo-booster",
+    "name": "SEO Booster",
+    "description": "Monitor rankings, uncover content gaps, and fix technical issues—prioritized tasks tell you what will move the needle first.",
+    "price": 24,
+    "currency": "USD",
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "Keyword & SERP tracking",
+      "Site crawl & priorities",
+      "Competitor snapshots",
+      "Core Web Vitals checks"
+    ],
+    "icon": "🔍",
+    "iconSrc": "/assets/icons/seo-booster.svg"
+  },
+  {
+    "id": "emailcraft-pro",
+    "name": "EmailCraft Pro",
+    "description": "Grow your list with drag-and-drop journeys, AI subject lines, and deliverability tools—see revenue attributed to each campaign.",
+    "price": 15,
+    "currency": "USD",
+    "period": "monthly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "Visual automation builder",
+      "A/B testing built in",
+      "AI copy suggestions",
+      "Real-time analytics"
+    ],
+    "icon": "📧",
+    "iconSrc": "/assets/icons/emailcraft-pro.svg"
+  },
+  {
+    "id": "socialsync",
+    "name": "SocialSync",
+    "description": "Plan a month of posts in one sitting—approve drafts with your team, auto-publish across networks, and report engagement in one place.",
+    "price": 199,
+    "currency": "USD",
+    "period": "one-time",
+    "tag": "Best Seller",
+    "tagType": "best seller",
+    "features": [
+      "Major networks supported",
+      "Calendar & approvals",
+      "Inbox & mentions",
+      "Team workspaces"
+    ],
+    "icon": "📱",
+    "iconSrc": "/assets/icons/socialsync.svg"
+  }
+]
