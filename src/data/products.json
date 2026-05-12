@@ -15,7 +15,7 @@
       "PDF & DOCX export"
     ],
     "icon": "📄",
-    "iconSrc": "/assets/icons/resume-ai-pro.svg"
+    "iconSrc": "/assets/icon-portfolio.png"
   },
   {
     "id": "designflow-studio",
@@ -33,7 +33,7 @@
       "Developer-ready export"
     ],
     "icon": "🎨",
-    "iconSrc": "/assets/icons/designflow-studio.svg"
+    "iconSrc": "/assets/icon-design-tool.png"
   },
   {
     "id": "codeassist-ai",
@@ -51,7 +51,7 @@
       "Secret-scan aware prompts"
     ],
     "icon": "💻",
-    "iconSrc": "/assets/icons/codeassist-ai.svg"
+    "iconSrc": "/assets/icon-operation.png"
   },
   {
     "id": "dataviz-pro",
@@ -87,7 +87,7 @@
       "Export up to 4K"
     ],
     "icon": "🎬",
-    "iconSrc": "/assets/icons/videomaker-suite.svg"
+    "iconSrc": "/assets/icon-play.png"
   },
   {
     "id": "seo-booster",
@@ -123,7 +123,7 @@
       "Real-time analytics"
     ],
     "icon": "📧",
-    "iconSrc": "/assets/icons/emailcraft-pro.svg"
+    "iconSrc": "/assets/icon-writing.png"
   },
   {
     "id": "socialsync",
@@ -141,6 +141,8 @@
       "Team workspaces"
     ],
     "icon": "📱",
-    "iconSrc": "/assets/icons/socialsync.svg"
+    "iconSrc": "/assets/icon-social-media.png"
   }
 ]
+
+

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="g-video" x1="6" y1="14" x2="42" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#9333ea"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="12" width="36" height="24" rx="4" stroke="url(#g-video)" stroke-width="2.5"/>
+  <path fill="url(#g-video)" d="M22 19v12l10-6-10-6z"/>
+  <path stroke="url(#g-video)" stroke-width="2" stroke-linecap="round" opacity="0.5" d="M10 8h6M32 8h6"/>
+</svg>
